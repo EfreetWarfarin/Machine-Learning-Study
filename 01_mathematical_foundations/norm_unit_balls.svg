@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 304" width="620" height="304" role="img" aria-labelledby="title description">
+<title id="title">二维 L1 与 L2 单位球</title>
+<desc id="description">两图坐标比例相同。左侧菱形与右侧圆盘都在横轴和纵轴的正负一处与坐标轴相交。填色内部的范数小于一，边界的范数等于一。</desc>
+<rect width="620" height="304" rx="12" fill="#f8fafc"/>
+<g font-family="Segoe UI, Microsoft YaHei, sans-serif" fill="#1e3342" text-anchor="middle">
+<g transform="translate(155 172)">
+<text y="-139" font-size="21" font-weight="600">L1 单位球</text>
+<text y="-114" font-size="16">|x| + |y| ≤ 1</text>
+<g stroke-width="3"><polygon points="0,-76 76,0 0,76 -76,0" fill="#cceee7" stroke="#117568"/></g>
+<path d="M -108 0 H 108 l -6 -3 m 6 3 l -6 3 M 0 102 V -100 l -3 6 m 3 -6 l 3 6" stroke="#506270" stroke-width="1.5" fill="none"/>
+<path d="M -76 -4 v 8 M 76 -4 v 8 M -4 -76 h 8 M -4 76 h 8" stroke="#334857" fill="none"/>
+<g font-size="14">
+<text x="119" y="5">x</text><text x="13" y="-97">y</text>
+<text x="-84" y="18">−1</text><text x="84" y="18">1</text>
+<text x="-13" y="-79">1</text><text x="-15" y="88">−1</text><text x="-10" y="16">0</text>
+</g></g>
+<g transform="translate(465 172)">
+<text y="-139" font-size="21" font-weight="600">L2 单位球</text>
+<text y="-114" font-size="16">x² + y² ≤ 1</text>
+<g stroke-width="3"><circle r="76" fill="#dbe7fa" stroke="#3764a4"/></g>
+<path d="M -108 0 H 108 l -6 -3 m 6 3 l -6 3 M 0 102 V -100 l -3 6 m 3 -6 l 3 6" stroke="#506270" stroke-width="1.5" fill="none"/>
+<path d="M -76 -4 v 8 M 76 -4 v 8 M -4 -76 h 8 M -4 76 h 8" stroke="#334857" fill="none"/>
+<g font-size="14">
+<text x="119" y="5">x</text><text x="13" y="-97">y</text>
+<text x="-84" y="18">−1</text><text x="84" y="18">1</text>
+<text x="-13" y="-79">1</text><text x="-15" y="88">−1</text><text x="-10" y="16">0</text>
+</g></g>
+</g></svg>

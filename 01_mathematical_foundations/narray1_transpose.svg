@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="442" viewBox="0 0 840 442" role="img" aria-labelledby="title description">
+  <title id="title">三维数组 narray1.T 的轴顺序</title>
+  <desc id="description">原数组的两层分别是 1、2、3、4 和 5、6、7、8。转置后的第零层按行是 1、5 和 3、7，第一层是 2、6 和 4、8。圆圈标出数字 5。</desc>
+  <style>
+    text { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; fill: #19344a; }
+    .axis { font-size: 15px; fill: #465c6b; }
+    .number { font-size: 25px; font-weight: 650; }
+  </style>
+  <rect width="840" height="442" rx="16" fill="#f8fafc"/>
+  <text x="28" y="43" font-size="27" font-weight="700">三维转置 · 从列到层</text>
+  <rect x="22" y="69" width="371" height="281" rx="14" fill="white" stroke="#d1dbe3"/>
+  <text x="42" y="104" font-size="23" font-weight="700">A = narray1</text>
+  <text x="42" y="134" class="axis">轴顺序 (i, j, k)</text>
+  <text x="120" y="174" text-anchor="middle" font-size="18" font-weight="600">A[0, :, :]</text>
+  <text x="96" y="202" class="axis" text-anchor="middle">k=0</text>
+  <text x="144" y="202" class="axis" text-anchor="middle">k=1</text>
+  <text x="65" y="244" class="axis" text-anchor="end">j=0</text>
+  <rect x="72" y="215" width="48" height="48" fill="#caf0e7" stroke="white" stroke-width="2"/>
+  <text x="96" y="248" class="number" text-anchor="middle" data-array="A" data-index="0,0,0">1</text>
+  <rect x="120" y="215" width="48" height="48" fill="#fee6bb" stroke="white" stroke-width="2"/>
+  <text x="144" y="248" class="number" text-anchor="middle" data-array="A" data-index="0,0,1">2</text>
+  <text x="65" y="292" class="axis" text-anchor="end">j=1</text>
+  <rect x="72" y="263" width="48" height="48" fill="#caf0e7" stroke="white" stroke-width="2"/>
+  <text x="96" y="296" class="number" text-anchor="middle" data-array="A" data-index="0,1,0">3</text>
+  <rect x="120" y="263" width="48" height="48" fill="#fee6bb" stroke="white" stroke-width="2"/>
+  <text x="144" y="296" class="number" text-anchor="middle" data-array="A" data-index="0,1,1">4</text>
+  <text x="293" y="174" text-anchor="middle" font-size="18" font-weight="600">A[1, :, :]</text>
+  <text x="269" y="202" class="axis" text-anchor="middle">k=0</text>
+  <text x="317" y="202" class="axis" text-anchor="middle">k=1</text>
+  <text x="238" y="244" class="axis" text-anchor="end">j=0</text>
+  <rect x="245" y="215" width="48" height="48" fill="#caf0e7" stroke="white" stroke-width="2"/>
+  <circle cx="269" cy="239" r="18" fill="none" stroke="#165c54" stroke-width="2.5"/>
+  <text x="269" y="248" class="number" text-anchor="middle" data-array="A" data-index="1,0,0">5</text>
+  <rect x="293" y="215" width="48" height="48" fill="#fee6bb" stroke="white" stroke-width="2"/>
+  <text x="317" y="248" class="number" text-anchor="middle" data-array="A" data-index="1,0,1">6</text>
+  <text x="238" y="292" class="axis" text-anchor="end">j=1</text>
+  <rect x="245" y="263" width="48" height="48" fill="#caf0e7" stroke="white" stroke-width="2"/>
+  <text x="269" y="296" class="number" text-anchor="middle" data-array="A" data-index="1,1,0">7</text>
+  <rect x="293" y="263" width="48" height="48" fill="#fee6bb" stroke="white" stroke-width="2"/>
+  <text x="317" y="296" class="number" text-anchor="middle" data-array="A" data-index="1,1,1">8</text>
+  <rect x="447" y="69" width="371" height="281" rx="14" fill="white" stroke="#d1dbe3"/>
+  <text x="467" y="104" font-size="23" font-weight="700">B = A.T</text>
+  <text x="467" y="134" class="axis">轴顺序 (k, j, i)</text>
+  <text x="545" y="174" text-anchor="middle" font-size="18" font-weight="600">B[0, :, :]</text>
+  <text x="521" y="202" class="axis" text-anchor="middle">i=0</text>
+  <text x="569" y="202" class="axis" text-anchor="middle">i=1</text>
+  <text x="490" y="244" class="axis" text-anchor="end">j=0</text>
+  <rect x="497" y="215" width="48" height="48" fill="#caf0e7" stroke="white" stroke-width="2"/>
+  <text x="521" y="248" class="number" text-anchor="middle" data-array="B" data-index="0,0,0">1</text>
+  <rect x="545" y="215" width="48" height="48" fill="#caf0e7" stroke="white" stroke-width="2"/>
+  <circle cx="569" cy="239" r="18" fill="none" stroke="#165c54" stroke-width="2.5"/>
+  <text x="569" y="248" class="number" text-anchor="middle" data-array="B" data-index="0,0,1">5</text>
+  <text x="490" y="292" class="axis" text-anchor="end">j=1</text>
+  <rect x="497" y="263" width="48" height="48" fill="#caf0e7" stroke="white" stroke-width="2"/>
+  <text x="521" y="296" class="number" text-anchor="middle" data-array="B" data-index="0,1,0">3</text>
+  <rect x="545" y="263" width="48" height="48" fill="#caf0e7" stroke="white" stroke-width="2"/>
+  <text x="569" y="296" class="number" text-anchor="middle" data-array="B" data-index="0,1,1">7</text>
+  <text x="718" y="174" text-anchor="middle" font-size="18" font-weight="600">B[1, :, :]</text>
+  <text x="694" y="202" class="axis" text-anchor="middle">i=0</text>
+  <text x="742" y="202" class="axis" text-anchor="middle">i=1</text>
+  <text x="663" y="244" class="axis" text-anchor="end">j=0</text>
+  <rect x="670" y="215" width="48" height="48" fill="#fee6bb" stroke="white" stroke-width="2"/>
+  <text x="694" y="248" class="number" text-anchor="middle" data-array="B" data-index="1,0,0">2</text>
+  <rect x="718" y="215" width="48" height="48" fill="#fee6bb" stroke="white" stroke-width="2"/>
+  <text x="742" y="248" class="number" text-anchor="middle" data-array="B" data-index="1,0,1">6</text>
+  <text x="663" y="292" class="axis" text-anchor="end">j=1</text>
+  <rect x="670" y="263" width="48" height="48" fill="#fee6bb" stroke="white" stroke-width="2"/>
+  <text x="694" y="296" class="number" text-anchor="middle" data-array="B" data-index="1,1,0">4</text>
+  <rect x="718" y="263" width="48" height="48" fill="#fee6bb" stroke="white" stroke-width="2"/>
+  <text x="742" y="296" class="number" text-anchor="middle" data-array="B" data-index="1,1,1">8</text>
+  <text x="420" y="251" text-anchor="middle" font-size="32">→</text>
+  <text x="28" y="387" font-size="19">同色追踪原列 k：绿色 k=0，橙色 k=1。转置后，每种颜色各占一层。</text>
+  <text x="28" y="419" font-size="19" font-weight="600">看圈出的 5：A[1, 0, 0]  →  B[0, 0, 1]</text>
+</svg>
