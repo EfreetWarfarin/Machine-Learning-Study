@@ -16,12 +16,12 @@
 
 ## 有哪些材料
 
-| 课程 | 可以直接使用 | 后续展开 |
+| 课程 | 可以直接使用 | 独立实践 |
 |---|---|---|
 | [机器学习](courses/machine_learning/README.md) | 四个阶段、20 份 Notebook、12 份工程任务书和离线示例 | 训练脚本、测试与报告由学习者在项目阶段交付 |
-| [Python 与软件工程](courses/python_engineering/README.md) | P01、P02 讲义、示例和示例测试 | P03～P06 模块卡 |
-| [深度学习进阶](courses/deep_learning_extensions/README.md) | V01～V04 的先修、对照实验和验收条件 | 按学习反馈补全讲义 |
-| [模型部署](courses/deployment/README.md) | D01～D03 的交付与故障实验设计 | 启动时隔离并验证部署依赖 |
+| [Python 与软件工程](courses/python_engineering/README.md) | P01～P06 讲义、示例和测试 | 从双源管理到异步恢复 |
+| [深度学习进阶](courses/deep_learning_extensions/README.md) | V01～V04 可执行 Notebook | 检测评价与时序对照实验 |
+| [模型部署](courses/deployment/README.md) | D01～D03 讲义、示例和测试 | 重载、容量测量和服务恢复 |
 
 ## 第一次运行
 

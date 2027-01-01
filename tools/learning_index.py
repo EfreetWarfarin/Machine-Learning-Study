@@ -40,12 +40,11 @@ def target(course, code):
         if len(matches) != 1:
             raise ValueError(f"{code} 应当对应一份讲义，实际匹配 {matches}")
         return matches[0].relative_to(ROOT).as_posix()
-    folder = {"P01": "p01_objects", "P02": "p02_interfaces"}.get(code)
-    path = (course / folder if folder else course) / "README.md"
-    anchor = "" if folder else "#" + code.lower()
-    if not path.is_file() or (anchor and f'id="{anchor[1:]}"' not in path.read_text(encoding="utf-8")):
-        raise ValueError(f"{code} 缺少讲义或锚点")
-    return path.relative_to(ROOT).as_posix() + anchor
+    suffix = ".ipynb" if course.name == "deep_learning_extensions" else "/README.md"
+    matches = list(course.glob(f"{code.lower()}_*{suffix}"))
+    if len(matches) != 1:
+        raise ValueError(f"{code} 应当对应一份讲义，实际匹配 {matches}")
+    return matches[0].relative_to(ROOT).as_posix()
 
 
 def render():

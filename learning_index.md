@@ -56,24 +56,24 @@
 |---|---|---|
 | P01 | [对象、作用域与容器](courses/python_engineering/p01_objects/README.md) | 待开始 |
 | P02 | [函数接口与资源管理](courses/python_engineering/p02_interfaces/README.md) | 待开始 |
-| P03 | [迭代与资源生命周期](courses/python_engineering/README.md#p03) | 待开始 |
-| P04 | [软件包与事件测试](courses/python_engineering/README.md#p04) | 待开始 |
-| P05 | [并发、队列与背压](courses/python_engineering/README.md#p05) | 待开始 |
-| P06 | [异步与故障恢复](courses/python_engineering/README.md#p06) | 待开始 |
+| P03 | [迭代与资源生命周期](courses/python_engineering/p03_iteration/README.md) | 待开始 |
+| P04 | [软件包与事件测试](courses/python_engineering/p04_packages/README.md) | 待开始 |
+| P05 | [并发、队列与背压](courses/python_engineering/p05_concurrency/README.md) | 待开始 |
+| P06 | [异步与故障恢复](courses/python_engineering/p06_recovery/README.md) | 待开始 |
 
 ## 深度学习进阶
 
 | 模块 | 学习材料 | 状态 |
 |---|---|---|
-| V01 | [目标检测评价](courses/deep_learning_extensions/README.md#v01) | 待开始 |
-| V02 | [多标签与回归](courses/deep_learning_extensions/README.md#v02) | 待开始 |
-| V03 | [时序与多任务](courses/deep_learning_extensions/README.md#v03) | 待开始 |
-| V04 | [注意力入门](courses/deep_learning_extensions/README.md#v04) | 待开始 |
+| V01 | [目标检测评价](courses/deep_learning_extensions/v01_detection.ipynb) | 待开始 |
+| V02 | [多标签与回归](courses/deep_learning_extensions/v02_multilabel.ipynb) | 待开始 |
+| V03 | [时序与多任务](courses/deep_learning_extensions/v03_sequence.ipynb) | 待开始 |
+| V04 | [注意力入门](courses/deep_learning_extensions/v04_attention.ipynb) | 待开始 |
 
 ## 模型部署与服务化
 
 | 模块 | 学习材料 | 状态 |
 |---|---|---|
-| D01 | [导出与一致性](courses/deployment/README.md#d01) | 待开始 |
-| D02 | [性能与资源](courses/deployment/README.md#d02) | 待开始 |
-| D03 | [服务交付](courses/deployment/README.md#d03) | 待开始 |
+| D01 | [导出与一致性](courses/deployment/d01_export/README.md) | 待开始 |
+| D02 | [性能与资源](courses/deployment/d02_performance/README.md) | 待开始 |
+| D03 | [服务交付](courses/deployment/d03_service/README.md) | 待开始 |

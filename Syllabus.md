@@ -43,3 +43,24 @@
 ## 课时核算
 
 原课程 168 必修 + 142 选修 = 310 学时。优先复用其中 ML02-01、02、03、04、07 共 40 学时，DL03-01～03 共 30 学时，E04-02、12 共 24 学时，合计 **94 学时**。它们已经包含在 310 学时内。M01-04、阶段 5 的原课选修以及新增工程练习均不在这 94 学时内。新增课程的实际工作量单独观察，不先行承诺总工时。
+
+
+## 新增课程的建议学时与讲义
+
+原机器学习课程仍为必修 168 学时、进阶选修 142 学时。下表用于估算新增课程投入，包含独立实践，跨课共用的项目证据只做一次。P06 为进阶内容，选择 D03 时先完成 P06。完整模块状态见[自动索引](learning_index.md)。
+
+| 讲义 | 建议学时 | 先修 |
+|---|---:|---|
+| [P01 · 两份记录为什么一起变了](courses/python_engineering/p01_objects/README.md) | 4 | 基础语法 |
+| [P02 · 新增一种来源，哪些代码需要改](courses/python_engineering/p02_interfaces/README.md) | 6 | P01 |
+| [P03 迭代与资源生命周期](courses/python_engineering/p03_iteration/README.md) | 6 | P02 |
+| [P04 软件包与事件测试](courses/python_engineering/p04_packages/README.md) | 6 | P03 |
+| [P05 并发、队列与背压](courses/python_engineering/p05_concurrency/README.md) | 8 | P04 |
+| [P06 异步与故障恢复（进阶）](courses/python_engineering/p06_recovery/README.md) | 8 | P05 |
+| [V01　目标检测评价](courses/deep_learning_extensions/v01_detection.ipynb) | 8 | ML02-07、DL03-03 |
+| [V02　多标签与回归](courses/deep_learning_extensions/v02_multilabel.ipynb) | 6 | DL03-02 |
+| [V03　时序与多任务](courses/deep_learning_extensions/v03_sequence.ipynb) | 10 | V02 |
+| [V04　注意力入门](courses/deep_learning_extensions/v04_attention.ipynb) | 8 | V03 |
+| [D01　导出与一致性](courses/deployment/d01_export/README.md) | 6 | DL03-02、E04-02 |
+| [D02　性能与资源](courses/deployment/d02_performance/README.md) | 6 | D01、P05 |
+| [D03　服务交付](courses/deployment/d03_service/README.md) | 8 | D02、P06 |
