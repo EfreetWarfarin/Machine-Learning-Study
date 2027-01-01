@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="428" viewBox="0 0 960 428" role="img" aria-labelledby="title description">
+  <title id="title">树与树之间传递了什么？</title>
+  <desc id="description">森林中的树分别看到抽样后的训练数据，预测时平均各树的概率。提升按轮次更新预测，下一棵树依据更新后的误差学习。</desc>
+  <defs>
+    <marker id="a215cb4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#215cb4"/></marker>
+    <marker id="a08766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08766e"/></marker>
+  </defs>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="426" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">树与树之间传递了什么？</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">ML02-05</text>
+  <text x="36" y="96" fill="#215cb4" font-size="20" font-weight="700" text-anchor="start">随机森林   ·   多棵树分别学习</text>
+  <rect x="36" y="156" width="163" height="72" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="117.5" y="187" fill="#215cb4" font-size="19" font-weight="700" text-anchor="middle">训练数据</text>
+  <text x="117.5" y="213" fill="#215cb4" font-size="16" font-weight="500" text-anchor="middle">抽行与选特征</text>
+  <path d="M202 192 H264 V130 H324" stroke="#215cb4" stroke-width="2" fill="none" marker-end="url(#a215cb4)"/>
+  <rect x="330" y="109" width="238" height="44" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="449" y="137" fill="#215cb4" font-size="17" font-weight="700" text-anchor="middle">树 1     正类概率 0.1</text>
+  <path d="M571 130 H630 V192 H690" stroke="#215cb4" stroke-width="2" fill="none" marker-end="url(#a215cb4)"/>
+  <path d="M202 192 H264 V190 H324" stroke="#215cb4" stroke-width="2" fill="none" marker-end="url(#a215cb4)"/>
+  <rect x="330" y="169" width="238" height="44" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="449" y="197" fill="#215cb4" font-size="17" font-weight="700" text-anchor="middle">树 2     正类概率 0.6</text>
+  <path d="M571 190 H630 V192 H690" stroke="#215cb4" stroke-width="2" fill="none" marker-end="url(#a215cb4)"/>
+  <path d="M202 192 H264 V250 H324" stroke="#215cb4" stroke-width="2" fill="none" marker-end="url(#a215cb4)"/>
+  <rect x="330" y="229" width="238" height="44" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="449" y="257" fill="#215cb4" font-size="17" font-weight="700" text-anchor="middle">树 3     正类概率 0.7</text>
+  <path d="M571 250 H630 V192 H690" stroke="#215cb4" stroke-width="2" fill="none" marker-end="url(#a215cb4)"/>
+  <rect x="696" y="156" width="229" height="72" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="810.5" y="187" fill="#215cb4" font-size="20" font-weight="700" text-anchor="middle">平均概率  0.467</text>
+  <text x="810.5" y="213" fill="#215cb4" font-size="16" font-weight="500" text-anchor="middle">按 0.5 判断为负类</text>
+  <path d="M33 288 L927 288" stroke="#cbd9e5" stroke-width="1.5" fill="none"/>
+  <text x="36" y="319" fill="#08766e" font-size="20" font-weight="700" text-anchor="start">梯度提升   ·   后一轮学习前一轮留下的误差</text>
+  <rect x="34" y="341" width="145" height="54" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="106.5" y="374" fill="#08766e" font-size="17" font-weight="700" text-anchor="middle">预测 6，目标 10</text>
+  <path d="M183 368 L215 368" stroke="#08766e" stroke-width="2.4" fill="none" marker-end="url(#a08766e)"/>
+  <rect x="221" y="341" width="145" height="54" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="293.5" y="374" fill="#08766e" font-size="17" font-weight="700" text-anchor="middle">残差 4</text>
+  <path d="M370 368 L402 368" stroke="#08766e" stroke-width="2.4" fill="none" marker-end="url(#a08766e)"/>
+  <rect x="408" y="341" width="145" height="54" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="480.5" y="374" fill="#08766e" font-size="17" font-weight="700" text-anchor="middle">修正 3 × 0.5</text>
+  <path d="M557 368 L589 368" stroke="#08766e" stroke-width="2.4" fill="none" marker-end="url(#a08766e)"/>
+  <rect x="595" y="341" width="145" height="54" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="667.5" y="374" fill="#08766e" font-size="17" font-weight="700" text-anchor="middle">新预测 7.5</text>
+  <path d="M744 368 L776 368" stroke="#08766e" stroke-width="2.4" fill="none" marker-end="url(#a08766e)"/>
+  <rect x="782" y="341" width="145" height="54" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="854.5" y="374" fill="#08766e" font-size="17" font-weight="700" text-anchor="middle">新残差 2.5</text>
+  </g>
+</svg>

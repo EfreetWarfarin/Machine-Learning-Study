@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="411" viewBox="0 0 960 411" role="img" aria-labelledby="title description">
+  <title id="title">一次训练更新与一次验证的区别</title>
+  <desc id="description">蓝色路径每个训练批次执行一次。验证时只做前向和统计，保持同一份参数。图中两行分别对应训练和验证的模式开关。</desc>
+  <defs>
+    <marker id="a215cb4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#215cb4"/></marker>
+    <marker id="a08766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08766e"/></marker>
+  </defs>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="409" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">一次训练更新与一次验证的区别</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">DL03-02</text>
+  <text x="31" y="96" fill="#215cb4" font-size="20" font-weight="700" text-anchor="start">训练一轮</text>
+  <text x="161" y="96" fill="#476079" font-size="18" font-weight="500" text-anchor="start">model.train()   ·   记录梯度</text>
+  <rect x="31" y="112" width="151" height="68" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="106.5" y="141" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">清梯度</text>
+  <text x="106.5" y="167" fill="#215cb4" font-size="16" font-weight="500" text-anchor="middle">zero_grad</text>
+  <path d="M186 146 L212 146" stroke="#215cb4" stroke-width="2.4" fill="none" marker-end="url(#a215cb4)"/>
+  <rect x="217" y="112" width="151" height="68" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="292.5" y="141" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">前向计算</text>
+  <text x="292.5" y="167" fill="#215cb4" font-size="16" font-weight="500" text-anchor="middle">model(x)</text>
+  <path d="M372 146 L398 146" stroke="#215cb4" stroke-width="2.4" fill="none" marker-end="url(#a215cb4)"/>
+  <rect x="403" y="112" width="151" height="68" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="478.5" y="141" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">计算损失</text>
+  <text x="478.5" y="167" fill="#215cb4" font-size="16" font-weight="500" text-anchor="middle">criterion</text>
+  <path d="M558 146 L584 146" stroke="#215cb4" stroke-width="2.4" fill="none" marker-end="url(#a215cb4)"/>
+  <rect x="589" y="112" width="151" height="68" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="664.5" y="141" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">反向传播</text>
+  <text x="664.5" y="167" fill="#215cb4" font-size="16" font-weight="500" text-anchor="middle">backward</text>
+  <path d="M744 146 L770 146" stroke="#215cb4" stroke-width="2.4" fill="none" marker-end="url(#a215cb4)"/>
+  <rect x="775" y="112" width="151" height="68" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="850.5" y="141" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">更新参数</text>
+  <text x="850.5" y="167" fill="#215cb4" font-size="16" font-weight="500" text-anchor="middle">step</text>
+  <path d="M850 183 V209 H106 V184" stroke="#215cb4" stroke-width="2.3" fill="none" marker-end="url(#a215cb4)"/>
+  <rect x="373" y="194" width="212" height="30" rx="8" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+  <text x="479" y="214" fill="#215cb4" font-size="16" font-weight="600" text-anchor="middle">还有训练批次就继续</text>
+  <text x="31" y="257" fill="#08766e" font-size="20" font-weight="700" text-anchor="start">轮末验证</text>
+  <text x="161" y="257" fill="#476079" font-size="18" font-weight="500" text-anchor="start">model.eval()   ·   关闭梯度记录</text>
+  <rect x="31" y="277" width="197" height="54" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="129.5" y="310" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">固定参数</text>
+  <path d="M232 304 L259 304" stroke="#08766e" stroke-width="2.4" fill="none" marker-end="url(#a08766e)"/>
+  <rect x="264" y="277" width="197" height="54" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="362.5" y="310" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">前向计算</text>
+  <path d="M465 304 L492 304" stroke="#08766e" stroke-width="2.4" fill="none" marker-end="url(#a08766e)"/>
+  <rect x="497" y="277" width="197" height="54" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="595.5" y="310" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">统计损失和正确数</text>
+  <path d="M698 304 L725 304" stroke="#08766e" stroke-width="2.4" fill="none" marker-end="url(#a08766e)"/>
+  <rect x="730" y="277" width="197" height="54" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="828.5" y="310" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">按实际样本数汇总</text>
+  <rect x="24" y="353" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="379" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">模式开关控制 Dropout 等层的行为，梯度开关控制是否记录计算图。</text>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="401" viewBox="0 0 960 401" role="img" aria-labelledby="title description">
+  <title id="title">查准率和查全率分别沿哪一边读？</title>
+  <desc id="description">两张表是同一批申请，行表示真实标签，列表示预测。先锁定共同的 TP = 4，再按高亮的列或行确定分母。题干没有给出真负例数。</desc>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="399" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">查准率和查全率分别沿哪一边读？</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">ML02-07</text>
+  <text x="244" y="94" fill="#215cb4" font-size="19" font-weight="700" text-anchor="middle">Precision   ·   拦下的申请中几份有风险</text>
+  <text x="203" y="135" fill="#476079" font-size="17" font-weight="600" text-anchor="middle">预测负</text>
+  <text x="359" y="135" fill="#476079" font-size="17" font-weight="600" text-anchor="middle">预测正</text>
+  <text x="79" y="182" fill="#476079" font-size="17" font-weight="600" text-anchor="middle">真实负</text>
+  <rect x="129" y="148" width="148" height="60" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="203" y="184" fill="#476079" font-size="19" font-weight="700" text-anchor="middle">TN   未给出</text>
+  <rect x="285" y="148" width="148" height="60" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="359" y="184" fill="#215cb4" font-size="19" font-weight="700" text-anchor="middle">FP   4</text>
+  <text x="79" y="250" fill="#476079" font-size="17" font-weight="600" text-anchor="middle">真实正</text>
+  <rect x="129" y="216" width="148" height="60" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="203" y="252" fill="#476079" font-size="19" font-weight="700" text-anchor="middle">FN   1</text>
+  <rect x="285" y="216" width="148" height="60" rx="8" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <text x="359" y="252" fill="#ffffff" font-size="19" font-weight="700" text-anchor="middle">TP   4</text>
+  <rect x="281" y="144" width="156" height="136" rx="10" fill="none" stroke="#215cb4" stroke-width="2.4"/>
+  <text x="262" y="319" fill="#215cb4" font-size="22" font-weight="700" text-anchor="middle">4 / (4 + 4) = 50%</text>
+  <text x="710" y="94" fill="#08766e" font-size="19" font-weight="700" text-anchor="middle">Recall   ·   真实风险中找到几份</text>
+  <text x="669" y="135" fill="#476079" font-size="17" font-weight="600" text-anchor="middle">预测负</text>
+  <text x="825" y="135" fill="#476079" font-size="17" font-weight="600" text-anchor="middle">预测正</text>
+  <text x="545" y="182" fill="#476079" font-size="17" font-weight="600" text-anchor="middle">真实负</text>
+  <rect x="595" y="148" width="148" height="60" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="669" y="184" fill="#476079" font-size="19" font-weight="700" text-anchor="middle">TN   未给出</text>
+  <rect x="751" y="148" width="148" height="60" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="825" y="184" fill="#476079" font-size="19" font-weight="700" text-anchor="middle">FP   4</text>
+  <text x="545" y="250" fill="#476079" font-size="17" font-weight="600" text-anchor="middle">真实正</text>
+  <rect x="595" y="216" width="148" height="60" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="669" y="252" fill="#08766e" font-size="19" font-weight="700" text-anchor="middle">FN   1</text>
+  <rect x="751" y="216" width="148" height="60" rx="8" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="825" y="252" fill="#ffffff" font-size="19" font-weight="700" text-anchor="middle">TP   4</text>
+  <rect x="591" y="212" width="312" height="68" rx="10" fill="none" stroke="#08766e" stroke-width="2.4"/>
+  <text x="728" y="319" fill="#08766e" font-size="22" font-weight="700" text-anchor="middle">4 / (1 + 4) = 80%</text>
+  <rect x="24" y="343" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="369" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">同一批结果可以同时有 50% 的查准率和 80% 的查全率。深色格是两个比率共同的分子。</text>
+  </g>
+</svg>

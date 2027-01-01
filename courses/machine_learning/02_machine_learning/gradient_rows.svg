@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="title description">
+  <title id="title">转置怎样把两条记录的误差汇总为梯度</title>
+  <desc id="description">从左到右读每一行。第一行按特征值给误差加权，第二行按常数 1 加权，再分别除以样本数 2。这里的误差为预测减真值。</desc>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="378" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">转置怎样把两条记录的误差汇总为梯度</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">ML02-02</text>
+  <text x="140" y="103" fill="#476079" font-size="18" font-weight="600" text-anchor="middle">设计矩阵的转置</text>
+  <text x="350" y="103" fill="#476079" font-size="18" font-weight="600" text-anchor="middle">误差列</text>
+  <text x="585" y="103" fill="#476079" font-size="18" font-weight="600" text-anchor="middle">逐行点积</text>
+  <text x="845" y="103" fill="#476079" font-size="18" font-weight="600" text-anchor="middle">平均梯度</text>
+  <rect x="36" y="128" width="210" height="65" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="95" y="166.5" fill="#215cb4" font-size="23" font-weight="700" text-anchor="middle">1</text>
+  <text x="187" y="166.5" fill="#215cb4" font-size="23" font-weight="700" text-anchor="middle">3</text>
+  <rect x="304" y="128" width="92" height="65" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="350" y="166.5" fill="#17324a" font-size="23" font-weight="700" text-anchor="middle">−1</text>
+  <rect x="456" y="128" width="258" height="65" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="585" y="166.5" fill="#215cb4" font-size="21" font-weight="700" text-anchor="middle">1 × (−1) + 3 × (−3)</text>
+  <rect x="788" y="128" width="133" height="65" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="854.5" y="166.5" fill="#215cb4" font-size="21" font-weight="700" text-anchor="middle">∂J/∂w = −5</text>
+  <rect x="36" y="207" width="210" height="65" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="95" y="245.5" fill="#08766e" font-size="23" font-weight="700" text-anchor="middle">1</text>
+  <text x="187" y="245.5" fill="#08766e" font-size="23" font-weight="700" text-anchor="middle">1</text>
+  <rect x="304" y="207" width="92" height="65" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="350" y="245.5" fill="#17324a" font-size="23" font-weight="700" text-anchor="middle">−3</text>
+  <rect x="456" y="207" width="258" height="65" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="585" y="245.5" fill="#08766e" font-size="21" font-weight="700" text-anchor="middle">1 × (−1) + 1 × (−3)</text>
+  <rect x="788" y="207" width="133" height="65" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="854.5" y="245.5" fill="#08766e" font-size="21" font-weight="700" text-anchor="middle">∂J/∂b = −2</text>
+  <text x="275" y="209" fill="#476079" font-size="28" font-weight="500" text-anchor="middle">×</text>
+  <text x="426" y="209" fill="#476079" font-size="28" font-weight="500" text-anchor="middle">=</text>
+  <text x="751" y="208" fill="#476079" font-size="21" font-weight="600" text-anchor="middle">÷ 2 →</text>
+  <rect x="24" y="322" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="348" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">两次点积都用完整的误差列。参数顺序为斜率 w、截距 b。</text>
+  </g>
+</svg>

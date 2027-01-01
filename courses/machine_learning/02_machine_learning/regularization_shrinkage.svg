@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="413" viewBox="0 0 960 413" role="img" aria-labelledby="title description">
+  <title id="title">同一个原始解，L1 和 L2 怎样把它拉向零</title>
+  <desc id="description">横轴是无惩罚时的解 a，纵轴是加入惩罚后的解。固定 λ = 0.5，左图中间一段被压到零，右图始终按同一比例缩小。</desc>
+  <defs>
+    <marker id="a476079" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#476079"/></marker>
+  </defs>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="411" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">同一个原始解，L1 和 L2 怎样把它拉向零</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">ML02-04</text>
+  <text x="246" y="88" fill="#215cb4" font-size="21" font-weight="700" text-anchor="middle">L1   ·   软阈值</text>
+  <rect x="207.5" y="109" width="77" height="222" rx="0" fill="#fff0dc" stroke="none" stroke-width="1.5"/>
+  <path d="M76.6 222 L426.95 222" stroke="#476079" stroke-width="2.4" fill="none" marker-end="url(#a476079)"/>
+  <path d="M246 331.2 L246 105" stroke="#476079" stroke-width="2.4" fill="none" marker-end="url(#a476079)"/>
+  <text x="434" y="215" fill="#476079" font-size="19" font-weight="500" text-anchor="middle">a</text>
+  <text x="230" y="118" fill="#476079" font-size="19" font-weight="500" text-anchor="middle">w</text>
+  <path d="M92 326 L400 118" stroke="#476079" stroke-width="1.5" fill="none" stroke-dasharray="5 6"/>
+  <path d="M92 300 L207.5 222 L284.5 222 L400 144" stroke="#215cb4" stroke-width="4" fill="none"/>
+  <circle cx="207.5" cy="222" r="5" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="208" y="279" fill="#ad470e" font-size="16" font-weight="600" text-anchor="middle">−0.5</text>
+  <circle cx="284.5" cy="222" r="5" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="284.5" y="247" fill="#ad470e" font-size="16" font-weight="600" text-anchor="middle">0.5</text>
+  <text x="92" y="243" fill="#476079" font-size="15" font-weight="500" text-anchor="middle">-2</text>
+  <text x="400" y="243" fill="#476079" font-size="15" font-weight="500" text-anchor="middle">2</text>
+  <text x="714" y="88" fill="#08766e" font-size="21" font-weight="700" text-anchor="middle">L2   ·   按比例缩小</text>
+  <path d="M544.6 222 L894.95 222" stroke="#476079" stroke-width="2.4" fill="none" marker-end="url(#a476079)"/>
+  <path d="M714 331.2 L714 105" stroke="#476079" stroke-width="2.4" fill="none" marker-end="url(#a476079)"/>
+  <text x="902" y="215" fill="#476079" font-size="19" font-weight="500" text-anchor="middle">a</text>
+  <text x="698" y="118" fill="#476079" font-size="19" font-weight="500" text-anchor="middle">w</text>
+  <path d="M560 326 L868 118" stroke="#476079" stroke-width="1.5" fill="none" stroke-dasharray="5 6"/>
+  <path d="M560 291.33 L675.5 239.33 L752.5 204.67 L868 152.67" stroke="#08766e" stroke-width="4" fill="none"/>
+  <circle cx="675.5" cy="239.33" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="752.5" cy="204.67" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="560" y="243" fill="#476079" font-size="15" font-weight="500" text-anchor="middle">-2</text>
+  <text x="868" y="243" fill="#476079" font-size="15" font-weight="500" text-anchor="middle">2</text>
+  <rect x="24" y="355" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="381" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">虚线表示不加惩罚时的 w = a。两侧使用相同坐标范围。</text>
+  </g>
+</svg>

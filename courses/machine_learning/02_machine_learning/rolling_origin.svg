@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="402" viewBox="0 0 960 402" role="img" aria-labelledby="title description">
+  <title id="title">滚动验证如何模拟连续三次部署</title>
+  <desc id="description">开发数据末尾的三个验证窗口各占 5 天，每折训练都从同一时刻开始。上一折已观测的验证数据可以进入下一折训练，最后 7 天始终保留。</desc>
+  <defs>
+    <marker id="a476079" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#476079"/></marker>
+  </defs>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="400" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">滚动验证如何模拟连续三次部署</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">ML02-10</text>
+  <text x="311" y="102" fill="#476079" font-size="17" font-weight="600" text-anchor="middle">最初 22 天</text>
+  <text x="554" y="102" fill="#476079" font-size="17" font-weight="600" text-anchor="middle">5 天</text>
+  <text x="644" y="102" fill="#476079" font-size="17" font-weight="600" text-anchor="middle">5 天</text>
+  <text x="734" y="102" fill="#476079" font-size="17" font-weight="600" text-anchor="middle">5 天</text>
+  <text x="842" y="102" fill="#476079" font-size="17" font-weight="600" text-anchor="middle">7 天</text>
+  <text x="62" y="154" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">第 1 折</text>
+  <rect x="113" y="122" width="392" height="51" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="309" y="153.5" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">训练 22 天  ·  528 行</text>
+  <rect x="509" y="122" width="86" height="51" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="552" y="153.5" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">验证</text>
+  <rect x="599" y="122" width="176" height="51" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="687" y="153.5" fill="#476079" font-size="17" font-weight="700" text-anchor="middle">未来</text>
+  <text x="62" y="220" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">第 2 折</text>
+  <rect x="113" y="188" width="482" height="51" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="354" y="219.5" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">训练 27 天  ·  648 行</text>
+  <rect x="599" y="188" width="86" height="51" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="642" y="219.5" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">验证</text>
+  <rect x="689" y="188" width="86" height="51" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="732" y="219.5" fill="#476079" font-size="17" font-weight="700" text-anchor="middle">未来</text>
+  <text x="62" y="286" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">第 3 折</text>
+  <rect x="113" y="254" width="572" height="51" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="399" y="285.5" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">训练 32 天  ·  768 行</text>
+  <rect x="689" y="254" width="86" height="51" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="732" y="285.5" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">验证</text>
+  <rect x="779" y="122" width="122" height="183" rx="8" fill="#f1eafd" stroke="none" stroke-width="1.5"/>
+  <text x="840" y="208.5" fill="#7043a3" font-size="19" font-weight="700" text-anchor="middle">测试</text>
+  <text x="840" y="234.5" fill="#7043a3" font-size="16" font-weight="500" text-anchor="middle">168 行</text>
+  <path d="M113 325 L905 325" stroke="#476079" stroke-width="2.4" fill="none" marker-end="url(#a476079)"/>
+  <rect x="24" y="344" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="370" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">45 天原始数据扣除首日的滞后预热期后剩 44 天。每个验证窗口中逐小时更新输入。</text>
+  </g>
+</svg>

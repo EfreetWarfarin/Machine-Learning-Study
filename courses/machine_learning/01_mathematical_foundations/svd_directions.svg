@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="413" viewBox="0 0 960 413" role="img" aria-labelledby="title description">
+  <title id="title">两列几乎相同，沿哪个方向变化最小？</title>
+  <desc id="description">左图把两列观测画成点，右图沿两条单位方向分别投影。相减时共同变化被抵消，剩下的波动很小。为便于看清，图中放大了噪声。</desc>
+  <defs>
+    <marker id="a476079" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#476079"/></marker>
+    <marker id="a08766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08766e"/></marker>
+    <marker id="aad470e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#ad470e"/></marker>
+  </defs>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="411" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">两列几乎相同，沿哪个方向变化最小？</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">M01-04</text>
+  <path d="M54 200 L380 200" stroke="#476079" stroke-width="2.4" fill="none" marker-end="url(#a476079)"/>
+  <path d="M217 332 L217 72" stroke="#476079" stroke-width="2.4" fill="none" marker-end="url(#a476079)"/>
+  <text x="376" y="225" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">第一列</text>
+  <text x="229" y="86" fill="#476079" font-size="16" font-weight="500" text-anchor="start">第二列</text>
+  <circle cx="118.04" cy="299.04" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="133.76" cy="292.76" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="144.02" cy="281.02" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="160.19" cy="275.19" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="167.67" cy="260.67" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="183.33" cy="254.33" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="188.04" cy="237.04" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="202.87" cy="229.87" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="205.67" cy="210.67" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="220" cy="203" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="222.39" cy="183.39" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="236.9" cy="175.9" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="240.5" cy="157.5" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="255.73" cy="150.73" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="261.77" cy="134.77" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="277.77" cy="128.77" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="286.69" cy="115.69" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="302.79" cy="109.79" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="314.21" cy="99.21" r="4" fill="#476079" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M98 319 L333 84" stroke="#08766e" stroke-width="3" fill="none" marker-end="url(#a08766e)"/>
+  <path d="M113 96 L311 294" stroke="#ad470e" stroke-width="3" fill="none" marker-end="url(#aad470e)"/>
+  <text x="354" y="98" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">相加</text>
+  <text x="341" y="308" fill="#ad470e" font-size="18" font-weight="700" text-anchor="middle">相减</text>
+  <path d="M422 83 L422 319" stroke="#cbd9e5" stroke-width="2" fill="none"/>
+  <text x="466" y="106" fill="#08766e" font-size="20" font-weight="700" text-anchor="start">和方向   (1, 1) / √2</text>
+  <path d="M469 157 L898 157" stroke="#476079" stroke-width="1.5" fill="none"/>
+  <path d="M684 150 L684 166" stroke="#476079" stroke-width="2" fill="none"/>
+  <circle cx="486" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="508" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="530" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="552" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="574" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="596" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="618" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="640" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="662" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="684" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="706" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="728" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="750" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="772" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="794" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="816" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="838" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="860" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="882" cy="157" r="4" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="684" y="185" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">0</text>
+  <text x="466" y="242" fill="#ad470e" font-size="20" font-weight="700" text-anchor="start">差方向   (1, −1) / √2</text>
+  <path d="M469 293 L898 293" stroke="#476079" stroke-width="1.5" fill="none"/>
+  <path d="M684 286 L684 302" stroke="#476079" stroke-width="2" fill="none"/>
+  <circle cx="684.07" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="693.51" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="692.05" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="702.39" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="695.34" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="704.66" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="692.07" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="699.73" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="683.34" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="690" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="672.78" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="679.79" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="664.99" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="673.47" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="663.54" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="673.54" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="669.38" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="679.58" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="680.42" cy="293" r="4" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="684" y="321" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">0</text>
+  <rect x="24" y="355" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="381" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">两个投影使用相同刻度。点列越短，对应方向上的方差越小。</text>
+  </g>
+</svg>

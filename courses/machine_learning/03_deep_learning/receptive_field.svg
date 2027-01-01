@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="434" viewBox="0 0 960 434" role="img" aria-labelledby="title description">
+  <title id="title">一个深层输出能看到多少个原始位置？</title>
+  <desc id="description">从最下方的输出位置 0 向上追踪依赖关系。高亮位置从 1 个扩展到 3 个、6 个，最终覆盖原输入的 0 至 7。浅灰位置没有参与这次计算。</desc>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="432" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">一个深层输出能看到多少个原始位置？</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">DL03-03</text>
+  <path d="M281 160 L211 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M281 160 L281 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M281 160 L351 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M351 160 L281 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M351 160 L351 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M351 160 L421 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M421 160 L351 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M421 160 L421 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M421 160 L491 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M491 160 L421 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M491 160 L491 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M491 160 L561 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M561 160 L491 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M561 160 L561 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M561 160 L631 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M631 160 L561 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M631 160 L631 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M631 160 L701 113" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M316 239 L281 192" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M316 239 L351 192" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M456 239 L421 192" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M456 239 L491 192" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M596 239 L561 192" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M596 239 L631 192" stroke="#86aad8" stroke-width="2" fill="none"/>
+  <path d="M456 318 L316 271" stroke="#08766e" stroke-width="2" fill="none"/>
+  <path d="M456 318 L456 271" stroke="#08766e" stroke-width="2" fill="none"/>
+  <path d="M456 318 L596 271" stroke="#08766e" stroke-width="2" fill="none"/>
+  <text x="31" y="103" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">原始输入</text>
+  <rect x="186" y="80" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="211" y="103" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">0</text>
+  <rect x="256" y="80" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="281" y="103" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">1</text>
+  <rect x="326" y="80" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="351" y="103" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">2</text>
+  <rect x="396" y="80" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="421" y="103" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">3</text>
+  <rect x="466" y="80" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="491" y="103" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">4</text>
+  <rect x="536" y="80" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="561" y="103" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">5</text>
+  <rect x="606" y="80" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="631" y="103" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">6</text>
+  <rect x="676" y="80" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="701" y="103" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">7</text>
+  <rect x="746" y="80" width="50" height="34" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="771" y="103" fill="#476079" font-size="16" font-weight="700" text-anchor="middle">8</text>
+  <rect x="816" y="80" width="50" height="34" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="841" y="103" fill="#476079" font-size="16" font-weight="700" text-anchor="middle">9</text>
+  <text x="31" y="182" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">3 点卷积</text>
+  <rect x="256" y="159" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="281" y="182" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">0</text>
+  <rect x="326" y="159" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="351" y="182" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">1</text>
+  <rect x="396" y="159" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="421" y="182" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">2</text>
+  <rect x="466" y="159" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="491" y="182" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">3</text>
+  <rect x="536" y="159" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="561" y="182" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">4</text>
+  <rect x="606" y="159" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="631" y="182" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">5</text>
+  <rect x="676" y="159" width="50" height="34" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="701" y="182" fill="#476079" font-size="16" font-weight="700" text-anchor="middle">6</text>
+  <rect x="746" y="159" width="50" height="34" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="771" y="182" fill="#476079" font-size="16" font-weight="700" text-anchor="middle">7</text>
+  <text x="31" y="261" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">2 点池化</text>
+  <rect x="291" y="238" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="316" y="261" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">0</text>
+  <rect x="431" y="238" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="456" y="261" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">1</text>
+  <rect x="571" y="238" width="50" height="34" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="596" y="261" fill="#215cb4" font-size="16" font-weight="700" text-anchor="middle">2</text>
+  <rect x="711" y="238" width="50" height="34" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="736" y="261" fill="#476079" font-size="16" font-weight="700" text-anchor="middle">3</text>
+  <text x="31" y="340" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">3 点卷积</text>
+  <rect x="431" y="317" width="50" height="34" rx="8" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="456" y="340" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">0</text>
+  <rect x="571" y="317" width="50" height="34" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="596" y="340" fill="#476079" font-size="16" font-weight="700" text-anchor="middle">1</text>
+  <text x="783" y="340" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">感受野宽度   1 → 3 → 4 → 8</text>
+  <rect x="24" y="376" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="402" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">池化步长为 2，其余步长为 1，均不填充。最后一层相邻位置的中心在原图上相隔 2 格。</text>
+  </g>
+</svg>

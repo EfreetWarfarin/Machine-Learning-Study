@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="405" viewBox="0 0 960 405" role="img" aria-labelledby="title description">
+  <title id="title">线性 SVM 的边界和间隔</title>
+  <desc id="description">蓝色圆代表正类，橙色方块代表负类。中线决定预测类别，落在两条虚线之间的样本即使分类正确，也仍有铰链损失。</desc>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="403" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">线性 SVM 的边界和间隔</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">ML02-09</text>
+  <rect x="204" y="107" width="186" height="187" rx="0" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <path d="M204 107 L204 294" stroke="#215cb4" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+  <text x="204" y="93" fill="#215cb4" font-size="17" font-weight="600" text-anchor="middle">f = -1</text>
+  <path d="M297 107 L297 294" stroke="#17324a" stroke-width="3" fill="none"/>
+  <text x="297" y="93" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">f = 0</text>
+  <path d="M390 107 L390 294" stroke="#215cb4" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+  <text x="390" y="93" fill="#215cb4" font-size="17" font-weight="600" text-anchor="middle">f = 1</text>
+  <rect x="83" y="140" width="12" height="12" rx="1" fill="#ad470e" stroke="none" stroke-width="1.5"/>
+  <rect x="128" y="214" width="12" height="12" rx="1" fill="#ad470e" stroke="none" stroke-width="1.5"/>
+  <rect x="198" y="201" width="12" height="12" rx="1" fill="#ad470e" stroke="none" stroke-width="1.5"/>
+  <rect x="117" y="259" width="12" height="12" rx="1" fill="#ad470e" stroke="none" stroke-width="1.5"/>
+  <rect x="182" y="139" width="12" height="12" rx="1" fill="#ad470e" stroke="none" stroke-width="1.5"/>
+  <rect x="198" y="269" width="12" height="12" rx="1" fill="#ad470e" stroke="none" stroke-width="1.5"/>
+  <circle cx="390" cy="159" r="7" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="406" cy="252" r="7" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="477" cy="191" r="7" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="454" cy="132" r="7" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="390" cy="226" r="7" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="337" cy="200" r="7" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="337" cy="200" r="13" fill="none" stroke="#08766e" stroke-width="2.5"/>
+  <path d="M204 312 L390 312" stroke="#215cb4" stroke-width="2" fill="none"/>
+  <path d="M204 306 L204 318" stroke="#215cb4" stroke-width="2" fill="none"/>
+  <path d="M390 306 L390 318" stroke="#215cb4" stroke-width="2" fill="none"/>
+  <text x="297" y="337" fill="#215cb4" font-size="18" font-weight="600" text-anchor="middle">间隔宽度   2 / ‖w‖</text>
+  <path d="M530 82 L530 320" stroke="#cbd9e5" stroke-width="1.5" fill="none"/>
+  <text x="573" y="128" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">中线右侧预测为正类</text>
+  <text x="573" y="166" fill="#08766e" font-size="19" font-weight="600" text-anchor="start">看绿色圈出的正样本</text>
+  <text x="573" y="205" fill="#476079" font-size="18" font-weight="500" text-anchor="start">它在正确的一侧，但分数小于 1。</text>
+  <text x="573" y="243" fill="#17324a" font-size="19" font-weight="600" text-anchor="start">此时 0 &lt; y f(x) &lt; 1，</text>
+  <text x="573" y="281" fill="#17324a" font-size="19" font-weight="600" text-anchor="start">损失 1 − y f(x) 仍然大于 0。</text>
+  <rect x="24" y="347" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="373" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">只看分类对错，会忽略样本离决策边界有多近。</text>
+  </g>
+</svg>

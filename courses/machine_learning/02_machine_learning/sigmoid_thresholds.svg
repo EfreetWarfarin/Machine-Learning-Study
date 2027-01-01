@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" role="img" aria-labelledby="title description">
+  <title id="title">从线性分数 z 到正类概率 p</title>
+  <desc id="description">先从横轴沿虚线向上找到曲线，再向左读概率。阈值从 0.5 调高至 0.8，相应的分数门槛从 0 移到 ln 4，曲线本身不变。</desc>
+  <defs>
+    <marker id="a476079" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#476079"/></marker>
+  </defs>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="408" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">从线性分数 z 到正类概率 p</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">ML02-03</text>
+  <path d="M75 310 L615 310" stroke="#cbd9e5" stroke-width="1" fill="none"/>
+  <text x="50" y="316" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">0</text>
+  <path d="M75 202.5 L615 202.5" stroke="#cbd9e5" stroke-width="1" fill="none"/>
+  <text x="50" y="208.5" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">0.5</text>
+  <path d="M75 138 L615 138" stroke="#cbd9e5" stroke-width="1" fill="none"/>
+  <text x="50" y="144" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">0.8</text>
+  <path d="M75 95 L615 95" stroke="#cbd9e5" stroke-width="1" fill="none"/>
+  <text x="50" y="101" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">1</text>
+  <path d="M75 310 L637 310" stroke="#476079" stroke-width="2.4" fill="none" marker-end="url(#a476079)"/>
+  <path d="M75 310 L75 72" stroke="#476079" stroke-width="2.4" fill="none" marker-end="url(#a476079)"/>
+  <text x="89" y="84" fill="#476079" font-size="18" font-weight="600" text-anchor="start">p</text>
+  <path d="M129 310 L129 315" stroke="#476079" stroke-width="2" fill="none"/>
+  <text x="129" y="334" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">-4</text>
+  <path d="M237 310 L237 315" stroke="#476079" stroke-width="2" fill="none"/>
+  <text x="237" y="334" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">-2</text>
+  <path d="M345 310 L345 315" stroke="#476079" stroke-width="2" fill="none"/>
+  <text x="345" y="334" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">0</text>
+  <path d="M453 310 L453 315" stroke="#476079" stroke-width="2" fill="none"/>
+  <text x="453" y="334" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">2</text>
+  <path d="M561 310 L561 315" stroke="#476079" stroke-width="2" fill="none"/>
+  <text x="561" y="334" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">4</text>
+  <text x="641" y="334" fill="#476079" font-size="18" font-weight="600" text-anchor="middle">z</text>
+  <path d="M75 308.56 L80.4 308.41 L85.8 308.25 L91.2 308.06 L96.6 307.86 L102 307.64 L107.4 307.39 L112.8 307.12 L118.2 306.82 L123.6 306.49 L129 306.13 L134.4 305.73 L139.8 305.3 L145.2 304.81 L150.6 304.28 L156 303.7 L161.4 303.06 L166.8 302.35 L172.2 301.58 L177.6 300.73 L183 299.8 L188.4 298.79 L193.8 297.68 L199.2 296.46 L204.6 295.14 L210 293.69 L215.4 292.12 L220.8 290.41 L226.2 288.55 L231.6 286.54 L237 284.37 L242.4 282.03 L247.8 279.5 L253.2 276.79 L258.6 273.88 L264 270.78 L269.4 267.47 L274.8 263.95 L280.2 260.23 L285.6 256.31 L291 252.18 L296.4 247.85 L301.8 243.34 L307.2 238.66 L312.6 233.82 L318 228.83 L323.4 223.72 L328.8 218.51 L334.2 213.21 L339.6 207.87 L345 202.5 L350.4 197.13 L355.8 191.79 L361.2 186.49 L366.6 181.28 L372 176.17 L377.4 171.18 L382.8 166.34 L388.2 161.66 L393.6 157.15 L399 152.82 L404.4 148.69 L409.8 144.77 L415.2 141.05 L420.6 137.53 L426 134.22 L431.4 131.12 L436.8 128.21 L442.2 125.5 L447.6 122.97 L453 120.63 L458.4 118.46 L463.8 116.45 L469.2 114.59 L474.6 112.88 L480 111.31 L485.4 109.86 L490.8 108.54 L496.2 107.32 L501.6 106.21 L507 105.2 L512.4 104.27 L517.8 103.42 L523.2 102.65 L528.6 101.94 L534 101.3 L539.4 100.72 L544.8 100.19 L550.2 99.7 L555.6 99.27 L561 98.87 L566.4 98.51 L571.8 98.18 L577.2 97.88 L582.6 97.61 L588 97.36 L593.4 97.14 L598.8 96.94 L604.2 96.75 L609.6 96.59 L615 96.44" stroke="#215cb4" stroke-width="4" fill="none"/>
+  <path d="M75 202.5 H345 V310" stroke="#08766e" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+  <circle cx="345" cy="202.5" r="6" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M75 138 H419.85989550047407 V310" stroke="#ad470e" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+  <circle cx="419.86" cy="138" r="6" fill="#ad470e" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="415.86" y="282" fill="#ad470e" font-size="17" font-weight="700" text-anchor="end">ln 4</text>
+  <rect x="682" y="102" width="238" height="82" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="801" y="138" fill="#08766e" font-size="19" font-weight="700" text-anchor="middle">概率门槛   0.5</text>
+  <text x="801" y="164" fill="#08766e" font-size="16" font-weight="500" text-anchor="middle">分数 z ≥ 0</text>
+  <rect x="682" y="205" width="238" height="82" rx="8" fill="#fff0dc" stroke="none" stroke-width="1.5"/>
+  <text x="801" y="241" fill="#ad470e" font-size="19" font-weight="700" text-anchor="middle">概率门槛   0.8</text>
+  <text x="801" y="267" fill="#ad470e" font-size="16" font-weight="500" text-anchor="middle">分数 z ≥ ln 4 ≈ 1.386</text>
+  <rect x="24" y="352" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="378" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">两条竖线之间的样本，按 0.5 会拦截，按 0.8 会放行。</text>
+  </g>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="398" viewBox="0 0 960 398" role="img" aria-labelledby="title description">
+  <title id="title">三折交叉验证中，每条记录轮流验证一次</title>
+  <desc id="description">每个小块代表一条记录。每轮都用蓝色部分重新拟合标准化器和模型。绿色部分只能使用本轮学到的变换，独立测试集始终隔离。</desc>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="396" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">三折交叉验证中，每条记录轮流验证一次</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">ML02-04</text>
+  <text x="195" y="96" fill="#476079" font-size="18" font-weight="700" text-anchor="middle">A 组</text>
+  <text x="389" y="96" fill="#476079" font-size="18" font-weight="700" text-anchor="middle">B 组</text>
+  <text x="583" y="96" fill="#476079" font-size="18" font-weight="700" text-anchor="middle">C 组</text>
+  <text x="59" y="150" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">第 1 折</text>
+  <rect x="105" y="116" width="180" height="54" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <rect x="118" y="134" width="14" height="18" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <rect x="137" y="134" width="14" height="18" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <rect x="156" y="134" width="14" height="18" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <rect x="175" y="134" width="14" height="18" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="239" y="150" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">验证</text>
+  <rect x="299" y="116" width="180" height="54" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <rect x="312" y="134" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="331" y="134" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="350" y="134" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="369" y="134" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <text x="433" y="150" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">训练</text>
+  <rect x="493" y="116" width="180" height="54" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <rect x="506" y="134" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="525" y="134" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="544" y="134" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="563" y="134" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <text x="627" y="150" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">训练</text>
+  <text x="59" y="219" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">第 2 折</text>
+  <rect x="105" y="185" width="180" height="54" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <rect x="118" y="203" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="137" y="203" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="156" y="203" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="175" y="203" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <text x="239" y="219" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">训练</text>
+  <rect x="299" y="185" width="180" height="54" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <rect x="312" y="203" width="14" height="18" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <rect x="331" y="203" width="14" height="18" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <rect x="350" y="203" width="14" height="18" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <rect x="369" y="203" width="14" height="18" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="433" y="219" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">验证</text>
+  <rect x="493" y="185" width="180" height="54" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <rect x="506" y="203" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="525" y="203" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="544" y="203" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="563" y="203" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <text x="627" y="219" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">训练</text>
+  <text x="59" y="288" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">第 3 折</text>
+  <rect x="105" y="254" width="180" height="54" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <rect x="118" y="272" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="137" y="272" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="156" y="272" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="175" y="272" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <text x="239" y="288" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">训练</text>
+  <rect x="299" y="254" width="180" height="54" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <rect x="312" y="272" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="331" y="272" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="350" y="272" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <rect x="369" y="272" width="14" height="18" rx="3" fill="#215cb4" stroke="none" stroke-width="1.5"/>
+  <text x="433" y="288" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">训练</text>
+  <rect x="493" y="254" width="180" height="54" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <rect x="506" y="272" width="14" height="18" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <rect x="525" y="272" width="14" height="18" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <rect x="544" y="272" width="14" height="18" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <rect x="563" y="272" width="14" height="18" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="627" y="288" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">验证</text>
+  <path d="M698 86 L698 313" stroke="#cbd9e5" stroke-width="2" fill="none" stroke-dasharray="5 5"/>
+  <rect x="723" y="116" width="203" height="192" rx="8" fill="#f1eafd" stroke="none" stroke-width="1.5"/>
+  <text x="824.5" y="207" fill="#7043a3" font-size="20" font-weight="700" text-anchor="middle">独立测试集</text>
+  <text x="824.5" y="233" fill="#7043a3" font-size="16" font-weight="500" text-anchor="middle">选型期间保持封存</text>
+  <rect x="24" y="340" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="366" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">每轮训练 8 条、验证 4 条。确定超参数后，用全部 12 条开发样本重新拟合。</text>
+  </g>
+</svg>

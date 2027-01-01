@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="411" viewBox="0 0 960 411" role="img" aria-labelledby="title description">
+  <title id="title">PCA 把一片点云压到一条轴上</title>
+  <desc id="description">蓝色点是中心化的二维观测。沿灰色垂线投到第一主轴得到绿色点。保留这个方向后，垂线的长度就是每个点的重构误差。</desc>
+  <defs>
+    <marker id="acbd9e5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#cbd9e5"/></marker>
+    <marker id="a08766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08766e"/></marker>
+  </defs>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="409" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">PCA 把一片点云压到一条轴上</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">ML02-06</text>
+  <path d="M45 206 L520 206" stroke="#cbd9e5" stroke-width="2.4" fill="none" marker-end="url(#acbd9e5)"/>
+  <path d="M275 330 L275 79" stroke="#cbd9e5" stroke-width="2.4" fill="none" marker-end="url(#acbd9e5)"/>
+  <path d="M76.44 305.28 L475.35 105.83" stroke="#08766e" stroke-width="3" fill="none" marker-end="url(#a08766e)"/>
+  <text x="487" y="92" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">PC1</text>
+  <path d="M141.47 296.7 L131.9 277.55" stroke="#476079" stroke-width="1.6" fill="none" stroke-dasharray="4 4"/>
+  <circle cx="131.9" cy="277.55" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="141.47" cy="296.7" r="6" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M146.35 234.91 L160.52 263.24" stroke="#476079" stroke-width="1.6" fill="none" stroke-dasharray="4 4"/>
+  <circle cx="160.52" cy="263.24" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="146.35" cy="234.91" r="6" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M206.25 280.93 L190.03 248.48" stroke="#476079" stroke-width="1.6" fill="none" stroke-dasharray="4 4"/>
+  <circle cx="190.03" cy="248.48" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="206.25" cy="280.93" r="6" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M200.39 199.88 L217.76 234.62" stroke="#476079" stroke-width="1.6" fill="none" stroke-dasharray="4 4"/>
+  <circle cx="217.76" cy="234.62" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="200.39" cy="199.88" r="6" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M244.68 207.96 L249.96 218.52" stroke="#476079" stroke-width="1.6" fill="none" stroke-dasharray="4 4"/>
+  <circle cx="249.96" cy="218.52" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="244.68" cy="207.96" r="6" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M305.32 204.04 L300.04 193.48" stroke="#476079" stroke-width="1.6" fill="none" stroke-dasharray="4 4"/>
+  <circle cx="300.04" cy="193.48" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="305.32" cy="204.04" r="6" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M349.61 212.12 L332.24 177.38" stroke="#476079" stroke-width="1.6" fill="none" stroke-dasharray="4 4"/>
+  <circle cx="332.24" cy="177.38" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="349.61" cy="212.12" r="6" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M343.75 131.07 L359.97 163.52" stroke="#476079" stroke-width="1.6" fill="none" stroke-dasharray="4 4"/>
+  <circle cx="359.97" cy="163.52" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="343.75" cy="131.07" r="6" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M403.65 177.09 L389.48 148.76" stroke="#476079" stroke-width="1.6" fill="none" stroke-dasharray="4 4"/>
+  <circle cx="389.48" cy="148.76" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="403.65" cy="177.09" r="6" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M408.53 115.3 L418.1 134.45" stroke="#476079" stroke-width="1.6" fill="none" stroke-dasharray="4 4"/>
+  <circle cx="418.1" cy="134.45" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="408.53" cy="115.3" r="6" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M531 89 L531 320" stroke="#cbd9e5" stroke-width="1.5" fill="none"/>
+  <text x="740" y="125" fill="#08766e" font-size="20" font-weight="700" text-anchor="middle">只保留沿 PC1 的坐标</text>
+  <path d="M552 206 L929 206" stroke="#08766e" stroke-width="2.5" fill="none" marker-end="url(#a08766e)"/>
+  <circle cx="580" cy="206" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="612" cy="206" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="645" cy="206" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="676" cy="206" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="712" cy="206" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="768" cy="206" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="804" cy="206" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="835" cy="206" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="868" cy="206" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="900" cy="206" r="5" fill="#08766e" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M740 199 L740 213" stroke="#17324a" stroke-width="2" fill="none"/>
+  <text x="740" y="239" fill="#476079" font-size="17" font-weight="500" text-anchor="middle">0</text>
+  <text x="740" y="290" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">二维点 (x₁, x₂)  →  一个投影值</text>
+  <rect x="24" y="353" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="379" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">主轴穿过数据中心。保留的投影方差越大，被舍弃的垂直距离平方和越小。</text>
+  </g>
+</svg>

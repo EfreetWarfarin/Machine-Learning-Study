@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="441" viewBox="0 0 960 441" role="img" aria-labelledby="title description">
+  <title id="title">奇数尺寸的特征如何跨层拼接</title>
+  <desc id="description">蓝色路径提取浅层细节，绿色路径下采样后再恢复空间尺寸。两路在 31 × 33 的同一网格上沿通道轴拼接，得到 12 个通道。</desc>
+  <defs>
+    <marker id="a215cb4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#215cb4"/></marker>
+    <marker id="a08766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08766e"/></marker>
+    <marker id="a7043a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7043a3"/></marker>
+  </defs>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="439" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">奇数尺寸的特征如何跨层拼接</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">DL03-05</text>
+  <text x="475" y="88" fill="#215cb4" font-size="19" font-weight="600" text-anchor="middle">跳跃连接   ·   保留浅层的 4 个通道</text>
+  <rect x="24" y="113" width="139" height="79" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="93.5" y="147.5" fill="#17324a" font-size="18" font-weight="700" text-anchor="middle">输入</text>
+  <text x="93.5" y="173.5" fill="#17324a" font-size="16" font-weight="500" text-anchor="middle">1 × 31 × 33</text>
+  <path d="M166 152 L196 152" stroke="#215cb4" stroke-width="2.4" fill="none" marker-end="url(#a215cb4)"/>
+  <rect x="202" y="113" width="153" height="79" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="278.5" y="147.5" fill="#215cb4" font-size="19" font-weight="700" text-anchor="middle">浅层卷积</text>
+  <text x="278.5" y="173.5" fill="#215cb4" font-size="16" font-weight="500" text-anchor="middle">4 × 31 × 33</text>
+  <path d="M359 152 L584 152" stroke="#215cb4" stroke-width="2.4" fill="none" marker-end="url(#a215cb4)"/>
+  <rect x="590" y="113" width="161" height="79" rx="8" fill="#f1eafd" stroke="none" stroke-width="1.5"/>
+  <text x="670.5" y="147.5" fill="#7043a3" font-size="19" font-weight="700" text-anchor="middle">通道拼接</text>
+  <text x="670.5" y="173.5" fill="#7043a3" font-size="16" font-weight="500" text-anchor="middle">12 × 31 × 33</text>
+  <path d="M755 152 L782 152" stroke="#7043a3" stroke-width="2.4" fill="none" marker-end="url(#a7043a3)"/>
+  <rect x="788" y="113" width="149" height="79" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="862.5" y="147.5" fill="#17324a" font-size="18" font-weight="700" text-anchor="middle">融合与分类</text>
+  <text x="862.5" y="173.5" fill="#17324a" font-size="16" font-weight="500" text-anchor="middle">3 × 31 × 33</text>
+  <path d="M278 198 L278 266" stroke="#08766e" stroke-width="2.4" fill="none" marker-end="url(#a08766e)"/>
+  <text x="361" y="237" fill="#08766e" font-size="18" font-weight="600" text-anchor="middle">池化与卷积</text>
+  <rect x="192" y="271" width="173" height="77" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="278.5" y="304.5" fill="#08766e" font-size="19" font-weight="700" text-anchor="middle">深层特征</text>
+  <text x="278.5" y="330.5" fill="#08766e" font-size="16" font-weight="500" text-anchor="middle">8 × 15 × 16</text>
+  <path d="M371 310 L580 310" stroke="#08766e" stroke-width="2.4" fill="none" marker-end="url(#a08766e)"/>
+  <text x="475" y="293" fill="#08766e" font-size="18" font-weight="600" text-anchor="middle">指定目标尺寸</text>
+  <rect x="586" y="271" width="169" height="77" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="670.5" y="304.5" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">双线性上采样</text>
+  <text x="670.5" y="330.5" fill="#08766e" font-size="16" font-weight="500" text-anchor="middle">8 × 31 × 33</text>
+  <path d="M670 267 L670 198" stroke="#08766e" stroke-width="2.4" fill="none" marker-end="url(#a08766e)"/>
+  <text x="787" y="239" fill="#7043a3" font-size="20" font-weight="700" text-anchor="middle">4 + 8 = 12</text>
+  <rect x="24" y="383" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="409" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">形状顺序为通道 × 高 × 宽。直接放大两倍只能得到 30 × 32，无法与浅层特征拼接。</text>
+  </g>
+</svg>

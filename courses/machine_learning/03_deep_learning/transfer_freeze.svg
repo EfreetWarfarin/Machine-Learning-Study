@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="383" viewBox="0 0 960 383" role="img" aria-labelledby="title description">
+  <title id="title">同一个预训练主干，两种更新范围</title>
+  <desc id="description">上排仅训练新分类头，下排同时更新第二个卷积块。两组都将主干置于评估模式，BatchNorm 运行统计量保持固定。</desc>
+  <defs>
+    <marker id="a476079" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#476079"/></marker>
+  </defs>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="381" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">同一个预训练主干，两种更新范围</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">DL03-06</text>
+  <text x="268" y="99" fill="#17324a" font-size="18" font-weight="700" text-anchor="middle">第一卷积块</text>
+  <text x="457" y="99" fill="#17324a" font-size="18" font-weight="700" text-anchor="middle">第二卷积块</text>
+  <text x="646" y="99" fill="#17324a" font-size="18" font-weight="700" text-anchor="middle">池化与展平</text>
+  <text x="835" y="99" fill="#17324a" font-size="18" font-weight="700" text-anchor="middle">新分类头</text>
+  <text x="91" y="164" fill="#17324a" font-size="20" font-weight="700" text-anchor="middle">特征提取</text>
+  <rect x="189" y="119" width="157" height="77" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="267.5" y="152.5" fill="#476079" font-size="19" font-weight="700" text-anchor="middle">冻结</text>
+  <text x="267.5" y="178.5" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">保留原权重</text>
+  <path d="M350 157 L373 157" stroke="#476079" stroke-width="2" fill="none" marker-end="url(#a476079)"/>
+  <rect x="378" y="119" width="157" height="77" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="456.5" y="152.5" fill="#476079" font-size="19" font-weight="700" text-anchor="middle">冻结</text>
+  <text x="456.5" y="178.5" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">保留原权重</text>
+  <path d="M539 157 L562 157" stroke="#476079" stroke-width="2" fill="none" marker-end="url(#a476079)"/>
+  <rect x="567" y="119" width="157" height="77" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="645.5" y="152.5" fill="#476079" font-size="19" font-weight="700" text-anchor="middle">无参数</text>
+  <text x="645.5" y="178.5" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">输出 10 维</text>
+  <path d="M728 157 L751 157" stroke="#476079" stroke-width="2" fill="none" marker-end="url(#a476079)"/>
+  <rect x="756" y="119" width="157" height="77" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="834.5" y="152.5" fill="#08766e" font-size="19" font-weight="700" text-anchor="middle">更新</text>
+  <text x="834.5" y="178.5" fill="#08766e" font-size="16" font-weight="500" text-anchor="middle">学习率 0.02</text>
+  <text x="91" y="266" fill="#17324a" font-size="20" font-weight="700" text-anchor="middle">局部微调</text>
+  <rect x="189" y="221" width="157" height="77" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="267.5" y="254.5" fill="#476079" font-size="19" font-weight="700" text-anchor="middle">冻结</text>
+  <text x="267.5" y="280.5" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">保留原权重</text>
+  <path d="M350 259 L373 259" stroke="#476079" stroke-width="2" fill="none" marker-end="url(#a476079)"/>
+  <rect x="378" y="221" width="157" height="77" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="456.5" y="254.5" fill="#08766e" font-size="19" font-weight="700" text-anchor="middle">更新</text>
+  <text x="456.5" y="280.5" fill="#08766e" font-size="16" font-weight="500" text-anchor="middle">学习率 0.002</text>
+  <path d="M539 259 L562 259" stroke="#476079" stroke-width="2" fill="none" marker-end="url(#a476079)"/>
+  <rect x="567" y="221" width="157" height="77" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="645.5" y="254.5" fill="#476079" font-size="19" font-weight="700" text-anchor="middle">无参数</text>
+  <text x="645.5" y="280.5" fill="#476079" font-size="16" font-weight="500" text-anchor="middle">输出 10 维</text>
+  <path d="M728 259 L751 259" stroke="#476079" stroke-width="2" fill="none" marker-end="url(#a476079)"/>
+  <rect x="756" y="221" width="157" height="77" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="834.5" y="254.5" fill="#08766e" font-size="19" font-weight="700" text-anchor="middle">更新</text>
+  <text x="834.5" y="280.5" fill="#08766e" font-size="16" font-weight="500" text-anchor="middle">学习率 0.02</text>
+  <rect x="24" y="325" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="351" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">评估模式控制层的运行行为。参数是否更新还取决于梯度开关和优化器中的参数组。</text>
+  </g>
+</svg>

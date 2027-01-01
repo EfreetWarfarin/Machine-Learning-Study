@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="339" viewBox="0 0 960 339" role="img" aria-labelledby="title description">
+  <title id="title">残差块怎样给输入留一条直达路径</title>
+  <desc id="description">输入 x 分成两条路径。上支路学习修正 F(x)，下支路直接保留 x。两路在相同位置按元素相加，通道数保持不变。</desc>
+  <defs>
+    <marker id="a476079" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#476079"/></marker>
+    <marker id="a215cb4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#215cb4"/></marker>
+    <marker id="a08766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08766e"/></marker>
+  </defs>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="337" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">残差块怎样给输入留一条直达路径</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">DL03-05</text>
+  <rect x="27" y="133" width="130" height="76" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="92" y="166" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">输入 x</text>
+  <text x="92" y="192" fill="#215cb4" font-size="16" font-weight="500" text-anchor="middle">4 × 8 × 8</text>
+  <path d="M157 171 H191" stroke="#215cb4" stroke-width="2.4"/>
+  <path d="M191 171 V105 H253" stroke="#215cb4" stroke-width="2.4" fill="none" marker-end="url(#a215cb4)"/>
+  <rect x="259" y="77" width="165" height="57" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="341.5" y="111.5" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">卷积 + BN</text>
+  <path d="M427 105 L463 105" stroke="#215cb4" stroke-width="2.4" fill="none" marker-end="url(#a215cb4)"/>
+  <rect x="468" y="77" width="91" height="57" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="513.5" y="111.5" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">ReLU</text>
+  <path d="M562 105 L593 105" stroke="#215cb4" stroke-width="2.4" fill="none" marker-end="url(#a215cb4)"/>
+  <rect x="598" y="77" width="148" height="57" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="672" y="111.5" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">卷积 + BN</text>
+  <path d="M749 105 H776 V149" stroke="#215cb4" stroke-width="2.4" fill="none" marker-end="url(#a215cb4)"/>
+  <path d="M191 171 V245 H776 V194" stroke="#08766e" stroke-width="2.7" fill="none" marker-end="url(#a08766e)"/>
+  <rect x="387" y="222" width="192" height="42" rx="8" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+  <text x="483" y="249" fill="#08766e" font-size="19" font-weight="700" text-anchor="middle">恒等捷径   x</text>
+  <text x="479" y="179" fill="#215cb4" font-size="18" font-weight="600" text-anchor="middle">F(x)    4 × 8 × 8</text>
+  <circle cx="191" cy="171" r="5" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="776" cy="171" r="20" fill="#17324a" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="776" y="179" fill="#ffffff" font-size="25" font-weight="600" text-anchor="middle">+</text>
+  <path d="M799 171 L822 171" stroke="#476079" stroke-width="2.4" fill="none" marker-end="url(#a476079)"/>
+  <rect x="827" y="133" width="111" height="76" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="882.5" y="166" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">输出 y</text>
+  <text x="882.5" y="192" fill="#08766e" font-size="16" font-weight="500" text-anchor="middle">4 × 8 × 8</text>
+  <rect x="24" y="281" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="307" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">图中省略批量轴。BN 表示批归一化。相加前检查两路的通道数和空间尺寸。</text>
+  </g>
+</svg>

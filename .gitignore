@@ -28,8 +28,19 @@ htmlcov/
 !.env.example
 
 # Editors and OS files
+/$HOME/
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 *.log
+
+# Local recovery material, personal assessments and offline reading
+/.local/
+/docs/*[Ii]nterview*.md
+/docs/*.pdf
+/assessments/private/
+**/private_evidence/
+**/logs/
+*.ckpt
+*.safetensors

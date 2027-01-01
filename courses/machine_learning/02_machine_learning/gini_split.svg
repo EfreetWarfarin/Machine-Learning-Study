@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="405" viewBox="0 0 960 405" role="img" aria-labelledby="title description">
+  <title id="title">一个切点把 8 条记录分到两个子节点</title>
+  <desc id="description">蓝色圆代表正例，橙色方块代表负例。左侧是纯节点，但只占总样本的四分之一。分裂后要用两个子节点各自的样本占比加权。</desc>
+  <defs>
+    <marker id="a215cb4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#215cb4"/></marker>
+    <marker id="a08766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08766e"/></marker>
+  </defs>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="958" height="403" rx="15" fill="#ffffff" stroke="#cbd9e5" stroke-width="1.5"/>
+  <rect x="27" y="24" width="6" height="26" rx="3" fill="#08766e" stroke="none" stroke-width="1.5"/>
+  <text x="48" y="46" fill="#17324a" font-size="25" font-weight="700" text-anchor="start">一个切点把 8 条记录分到两个子节点</text>
+  <text x="930" y="44" fill="#476079" font-size="16" font-weight="600" text-anchor="end">ML02-05</text>
+  <rect x="290" y="69" width="380" height="89" rx="8" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="99" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">父节点   4 正 4 负    Gini = 1/2</text>
+  <circle cx="375" cy="130" r="9" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="405" cy="130" r="9" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="435" cy="130" r="9" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="465" cy="130" r="9" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="487" y="122" width="16" height="16" rx="2" fill="#ad470e" stroke="none" stroke-width="1.5"/>
+  <rect x="517" y="122" width="16" height="16" rx="2" fill="#ad470e" stroke="none" stroke-width="1.5"/>
+  <rect x="547" y="122" width="16" height="16" rx="2" fill="#ad470e" stroke="none" stroke-width="1.5"/>
+  <rect x="577" y="122" width="16" height="16" rx="2" fill="#ad470e" stroke="none" stroke-width="1.5"/>
+  <path d="M480 161 V186 H248 V215" stroke="#215cb4" stroke-width="2.4" fill="none" marker-end="url(#a215cb4)"/>
+  <path d="M480 161 V186 H712 V215" stroke="#08766e" stroke-width="2.4" fill="none" marker-end="url(#a08766e)"/>
+  <rect x="310" y="169" width="103" height="34" rx="8" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+  <rect x="547" y="169" width="103" height="34" rx="8" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+  <text x="362" y="193" fill="#215cb4" font-size="18" font-weight="700" text-anchor="middle">权重 2/8</text>
+  <text x="598" y="193" fill="#08766e" font-size="18" font-weight="700" text-anchor="middle">权重 6/8</text>
+  <rect x="55" y="219" width="386" height="102" rx="8" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+  <text x="248" y="251" fill="#215cb4" font-size="18" font-weight="600" text-anchor="middle">左节点   2 正 0 负    Gini = 0</text>
+  <circle cx="233" cy="288" r="9" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="263" cy="288" r="9" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="519" y="219" width="386" height="102" rx="8" fill="#dbf4ee" stroke="none" stroke-width="1.5"/>
+  <text x="712" y="251" fill="#08766e" font-size="18" font-weight="600" text-anchor="middle">右节点   2 正 4 负    Gini = 4/9</text>
+  <circle cx="637" cy="288" r="9" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="667" cy="288" r="9" fill="#215cb4" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="689" y="280" width="16" height="16" rx="2" fill="#ad470e" stroke="none" stroke-width="1.5"/>
+  <rect x="719" y="280" width="16" height="16" rx="2" fill="#ad470e" stroke="none" stroke-width="1.5"/>
+  <rect x="749" y="280" width="16" height="16" rx="2" fill="#ad470e" stroke="none" stroke-width="1.5"/>
+  <rect x="779" y="280" width="16" height="16" rx="2" fill="#ad470e" stroke="none" stroke-width="1.5"/>
+  <rect x="24" y="347" width="912" height="40" rx="7" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+  <text x="480" y="373" fill="#17324a" font-size="18" font-weight="500" text-anchor="middle">加权后为 (2/8) × 0 + (6/8) × (4/9) = 1/3，分裂收益为 1/2 − 1/3 = 1/6。</text>
+  </g>
+</svg>
